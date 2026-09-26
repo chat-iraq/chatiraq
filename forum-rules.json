@@ -44,8 +44,8 @@
       ".read": false,
       ".write": false,
       "staff": {
-        ".read": "auth != null && auth.uid === $uid",
         "$uid": {
+          ".read": "auth != null && auth.uid === $uid",
           ".write": false
         }
       },
@@ -58,7 +58,7 @@
         "counts": {
           ".read": true,
           "$topicId": {
-            ".write": "auth != null && newData.isNumber() && ((!data.exists() && (newData.val() === 0 || newData.val() === 1)) || newData.val() === (data.val() || 0) + 1 || newData.val() === (data.val() || 0) - 1)",
+            ".write": "auth != null && newData.isNumber() && ((!data.exists() && (newData.val() === 0 || newData.val() === 1)) || newData.val() === (data.exists() ? data.val() : 0) + 1 || newData.val() === (data.exists() ? data.val() : 0) - 1)",
             ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 100000"
           }
         },
