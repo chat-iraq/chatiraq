@@ -15,6 +15,7 @@
 | `imetze.com` | `kaz/index.html` | حذف «الوادي لخدمات السيو» |
 | `iraq4net.com` | `kaz/index.html` | حذف «عراق فور نت» |
 | `iraqena.net` | `kaz/index.html` | حذف «منتديات عراقنا» |
+| `zagchat.net` | `baghdad/index.html` (رسالة دردشة قديمة) | استُبدل الذكر النصي بـ`chat-iraq.com` |
 
 ## إصلاحات مرافقة
 
@@ -43,5 +44,6 @@ node scripts/verify-external-links.mjs
 4. صورة/وسيط `<img>`/`<source>` من نطاق خارجي.
 5. رابط مشاركة بلا `rel="nofollow"`.
 6. `<iframe>` خارجي غير مسموح.
+7. ذكر نصي ظاهر لدومين خارجي غير مسموح (حتى لو لم يكن رابطاً)، مثل اسم موقع منافس داخل رسالة قديمة.
 
 مضاف إلى `npm run check` بعد فحصي العراق ودُرر.

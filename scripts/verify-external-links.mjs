@@ -13,7 +13,14 @@ const ALLOWED_ANCHOR_HOSTS = new Set([
 ]);
 
 // مضيفات منافسة/ضعيفة يجب ألا تعود إطلاقاً.
-const BANNED_HOSTS = ['chat-iraq.co', 'iraqi1.net', 'imetze.com', 'iraq4net.com', 'iraqena.net'];
+const BANNED_HOSTS = ['chat-iraq.co', 'iraqi1.net', 'imetze.com', 'iraq4net.com', 'iraqena.net', 'zagchat.net'];
+
+// مضيفات يجوز ذكرها كنص ظاهر (بريد تواصل أو هوية رسمية) دون أن تكون رابطاً.
+const TEXT_ALLOWED_HOSTS = new Set([
+  'chat-iraq.com', 'gmail.com',
+  'facebook.com', 'x.com', 'twitter.com', 't.me', 'wa.me', 'instagram.com',
+  'web.archive.org', 'rdap.org',
+]);
 
 // مضيفات المشاركة: يجب أن تحمل rel="nofollow".
 const SHARE_HOSTS = new Set(['facebook.com', 'x.com', 'twitter.com', 't.me', 'wa.me']);
@@ -48,11 +55,13 @@ const malformedSelf = [];
 const hotlinkedMedia = [];
 const shareWithoutNofollow = [];
 const badIframes = [];
+const textMentions = [];
 let anchors = 0;
 let externalAnchors = 0;
 
 const bannedRe = new RegExp('(?:' + BANNED_HOSTS.map((h) => h.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')(?![a-z0-9])', 'gi');
 const malformedRe = /chat-iraq\.com(?=[a-z0-9])/i;
+const textDomainRe = /\b(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+(?:com|net|org|chat|co|me|info|io|ly|tv|online|site|xyz|club|top|link|app|dev|iq|eg|sa|ae|kw|jo|lb|sy|ma|tn|dz|om|qa|bh|ye|ps|sd)\b/gi;
 const tagRe = /<(a|img|iframe|source)\b[^>]*>/gi;
 const hrefRe = /\bhref\s*=\s*["']([^"']+)["']/i;
 const srcRe = /\bsrc\s*=\s*["']([^"']+)["']/i;
@@ -70,6 +79,21 @@ for (const file of files) {
   }
 
   if (malformedRe.test(html) && !malformedSelf.includes(rel)) malformedSelf.push(rel);
+
+  // ذكر نصي لدومين خارجي (حتى لو لم يكن رابطاً) — يمنع تسريب أسماء مواقع منافسة.
+  const visible = html
+    .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, ' ')
+    .replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, ' ')
+    .replace(/<!--[\s\S]*?-->/g, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&[a-z]+;|&#\d+;/gi, ' ');
+  const seenText = new Set();
+  for (const m of visible.matchAll(textDomainRe)) {
+    const host = m[0].toLowerCase().replace(/^www\./, '');
+    if (seenText.has(host) || TEXT_ALLOWED_HOSTS.has(host)) continue;
+    seenText.add(host);
+    textMentions.push(`${rel} -> ${host}`);
+  }
 
   for (const t of html.matchAll(tagRe)) {
     const tagName = t[1].toLowerCase();
@@ -137,6 +161,7 @@ check(malformedSelf.length === 0, `لا روابط ذاتية مشوّهة مث�
 check(hotlinkedMedia.length === 0, `لا صور/وسائط مستضافة من نطاق خارجي (${hotlinkedMedia.slice(0, 3).join(' | ') || '0'})`);
 check(shareWithoutNofollow.length === 0, `روابط المشاركة كلها nofollow (${shareWithoutNofollow.slice(0, 3).join(' | ') || '0'})`);
 check(badIframes.length === 0, `لا إطارات خارجية غير مسموحة (${badIframes.slice(0, 3).join(' | ') || '0'})`);
+check(textMentions.length === 0, `لا ذكر نصي لدومين خارجي غير مسموح (${textMentions.slice(0, 5).join(' | ') || '0'})`);
 
 console.log(`\nScanned ${files.length} HTML files, ${anchors} absolute anchors (${externalAnchors} external).`);
 console.log(`EXTERNAL LINK CHECKS: ${pass} PASS, ${fail} FAIL`);
