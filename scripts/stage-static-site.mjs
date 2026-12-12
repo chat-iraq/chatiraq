@@ -34,7 +34,7 @@ function walk(directory) {
       continue;
     }
 
-    if (!entry.isFile() || excludedFiles.has(entry.name)) {
+    if (!entry.isFile() || excludedFiles.has(entry.name) || /^session-ses_.*\.md$/i.test(entry.name)) {
       skipped += 1;
       continue;
     }

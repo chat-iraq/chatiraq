@@ -4,4 +4,4 @@ dist
 *.log
 .env
 .env.*
-!.env.example
+!.env.examplesession-ses_*.md
