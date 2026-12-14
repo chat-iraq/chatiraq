@@ -15,7 +15,7 @@ export function Footer() {
           </Link>
           <p className="mt-3 text-sm leading-relaxed text-slate-400">
             منصة دردشة عراقية مجانية وآمنة، تجمع شباب وبنات العراق من كل المحافظات للتعارف والحوار
-            بلا تسجيل.
+            بدون تسجيل.
           </p>
         </div>
 

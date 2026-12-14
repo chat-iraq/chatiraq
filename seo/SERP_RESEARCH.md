@@ -12,7 +12,7 @@
   - `https://blog.xenalive.me/protect-a-voice-chat-account/` — زاوية الدردشة الصوتية + قاعدة «الموظفون لا يطلبون كلمة المرور».
   - `https://cso.cyberhandbook.org/ar/topics/securing-accounts-devices/tamyn-alhsabat-klmat-almrwr-walmsadqt-thnayyt-alaml` — مديرو كلمات المرور و2FA.
   - `https://www.how-ar.com/how-to-use-telegram-security-features/` — تطبيق 2FA على تليجرام خطوة بخطوة.
-  - `https://lock.pub/ar/blog/encrypted-chat-no-app-no-registration` — تشفير E2E بلا تسجيل.
+  - `https://lock.pub/ar/blog/encrypted-chat-no-app-no-registration` — تشفير E2E بدون تسجيل.
 - فجوة المحتوى: لا يوجد منافس يجمع «حماية الحساب + خصوصية الغرفة العامة» في سياق مواقع الشات العربية.
 - زاوية مقترحة: عبارة مرور طويلة، عدم تشارك رمز التحقق، مراجعة الأجهزة، والتمييز بين خطاب الدعم الرسمي والحسابات المنتحلة.
 - الكلمات المرصودة: حماية حساب، كلمة مرور قوية، المصادقة الثنائية، رمز التحقق، إدارة الأجهزة.

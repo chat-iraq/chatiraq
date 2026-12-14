@@ -42,7 +42,7 @@ export default function Home() {
   useSeo({
     title: 'دردشة عراقية مجانية',
     description:
-      'أفضل منصة دردشة عراقية مجانية بلا تسجيل. غرف للتعارف والحوار من كل المحافظات، سريعة وآمنة ومباشرة.',
+      'أفضل منصة دردشة عراقية مجانية بدون تسجيل. غرف للتعارف والحوار من كل المحافظات، سريعة وآمنة ومباشرة.',
     path: '/',
   })
 
@@ -51,7 +51,7 @@ export default function Home() {
       <section className="container-px pb-10 pt-16 sm:pt-24">
         <div className="mx-auto max-w-3xl text-center">
           <Badge tone="brand" className="mb-5 px-3.5 py-1.5 text-sm">
-            💬 دردشة عراقية فورية — بلا تسجيل
+            💬 دردشة عراقية فورية — بدون تسجيل
           </Badge>
           <h1 className="font-display text-4xl font-bold leading-tight text-slate-50 sm:text-5xl">
             تعرّف وحبّ واحچي مع{' '}

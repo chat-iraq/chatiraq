@@ -40,8 +40,8 @@ for (const room of rooms) {
   const html = fs.readFileSync(file, 'utf8');
   let next = html;
 
-  const title = `دردشة ${room.name} | شات ${room.name} من الجوال بلا تسجيل`;
-  const description = `دردشة ${room.name} الآن بلا تسجيل: شات ${room.name} كتابي وصوتي من متصفح الجوال، باسم مستعار وبقواعد واضحة تحفظ خصوصيتك. ابدأ مباشرة دون تحميل تطبيق.`;
+  const title = `دردشة ${room.name} | شات ${room.name} من الجوال بدون تسجيل`;
+  const description = `دردشة ${room.name} الآن بدون تسجيل: شات ${room.name} كتابي وصوتي من متصفح الجوال، باسم مستعار وبقواعد واضحة تحفظ خصوصيتك. ابدأ مباشرة دون تحميل تطبيق.`;
 
   if (/<title>[\s\S]*?<\/title>/i.test(next)) {
     next = next.replace(/<title>[\s\S]*?<\/title>/i, `<title>${title}</title>`);
