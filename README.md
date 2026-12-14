@@ -1,71 +1,64 @@
-# عسل تايم 🍯
+# عسل تايم
 
-> منصة دردشة عراقية مجانية — إعادة بناء كاملة (v3) بـ **React + Vite + Tailwind CSS** مع تصدير ثابت متوافق مع GitHub Pages.
+منصة دردشة عربية مجانية تعمل من متصفح الجوال مباشرة، بلا تسجيل وبأسماء مستعارة. تجمع غرف الدردشة الكتابية والصوتية مع ألعاب جماعية خفيفة في مكان واحد.
 
-الدومين: `https://chat-iraq.com`
-
----
-
-## نظرة عامة
-
-- **Framework:** Vite + React 18 (Static Export — بدون خادم)
-- **التصميم:** Tailwind CSS + خطوط عربية مدمجة (Tajawal / Readex Pro) مع `font-display: swap`
-- **RTL:** `<html lang="ar" dir="rtl">` في كامل الموقع
-- **SEO:** عناوين ووصف وOpenGraph وTwitter Cards وJSON-LD (Organization/WebSite/WebPage + Schema لكل غرفة)، `sitemap.xml` و`robots.txt`
-- **الدردشة:** محرّك غرف فوري (مزامنة لحظية بين التبويبات عبر BroadcastChannel + ذاكرة محلية) مع دعم اختياري لخادم `Socket.io` عبر `VITE_SOCKET_URL`
-
-## البنية (Clean Architecture)
-
-```
-src/
-├── components/
-│   ├── ui/        # عناصر ذرّية: Button, Input, Modal, Badge, Avatar…
-│   ├── chat/      # MessageList, ChatInput, UserList, Sidebar, EmojiPicker…
-│   └── layout/    # Header, Navbar, Footer, PageLayout
-├── pages/         # Home, Chat, Rooms, Room, About, Rules, Contact, Privacy, Terms, 404
-├── hooks/         # useChat, useSeo, useOnlineStatus, useTheme, useLocalStorage, useWindowSize
-├── services/      # chatBus (محلي) + socket (اختياري) + storage
-├── data/          # الغرف، الرسائل، القوانين، الأسئلة الشائعة، التنقل
-├── styles/        # index.css (Tailwind) + fonts.css (خطوط عربية)
-├── types/         # نماذج البيانات (JSDoc)
-└── utils/         # ادوات: SEO، تنسيق، خوارزميات
-```
-
-## التشغيل محلياً
-
-```powershell
-npm install
-npm run dev        # تطوير بمعاينة مباشرة
-npm run build      # بناء إنتاجي إلى dist/
-npm run check      # فحص جودة البناء (SEO/ملفات النشر/كود مؤقت)
-npm run preview    # معاينة البناء محلياً
-```
-
-> ملاحظة: عند تشغيل `npm install` لأول مرة على npm ≥ 11 قد يطلب النظام الموافقة على سكربت تثبيت `esbuild` (`npm approve-scripts esbuild`).
-
-## التفاعل مع Socket.io المنفصل (اختياري)
-
-اضبط متغير البيئة ثم أعد البناء:
-
-```
-VITE_SOCKET_URL=https://your-socket-server.example
-```
-
-من دون ذلك يعمل الموقع بكامل وظائفه عبر الطبقة المحلية المدمجة.
-
-## النشر
-
-- الـ **GitHub Actions** (`deploy.yml`) يبني ويرفع `dist/` إلى GitHub Pages تلقائياً عند كل Push على `main`.
-- فعّل النشر في Settings → Pages → **Deploy from a branch (GitHub Actions)**.
-- ملف `CNAME` مضمّن ضمن المخرجات.
-
-## جودة البناء
-
-```powershell
-npm run check
-```
-
-يتحقق من: `lang=ar`/`dir=rtl`، وسوم `content-language`/`og:locale=ar_IQ`، الـ Schema، canonical، `robots.txt`، `sitemap.xml`، `404.html`، وغياب أي كود مؤقت (TODO/placeholder).
+**الموقع:** https://chat-iraq.com/
 
 ---
-© عسل تايم — جميع الحقوق محفوظة.
+
+## ما الذي يقدّمه الموقع
+
+- **غرف دردشة عامة** بالكتابة والصوت، بلا حساب ولا كلمة مرور.
+- **غرف حسب البلد والاهتمام:** العراق، الخليج، مصر، المغرب، الأردن، الشام، وغيرها.
+- **لوبي ألعاب جماعية:** لودو، إكس أو، مسابقة أسئلة، خمّن الكلمة، فُزورة اليوم، سباق الكلمات.
+- **محتوى إرشادي:** مقالات عن الدردشة الآمنة، أسئلة شائعة، دليل استخدام، وقواعد واضحة.
+
+## أقسام الموقع
+
+| القسم | الرابط | الوصف |
+| --- | --- | --- |
+| الرئيسية | https://chat-iraq.com/ | نقطة الدخول إلى الدردشة والألعاب |
+| غرف الدردشة | https://chat-iraq.com/dardasha/ | فهرس الغرف مقسّم حسب البلد والموضوع |
+| دردشة العراق | https://chat-iraq.com/dardasha/iraq/ | غرف عراقية وعن أبواب موضوعية عراقية |
+| درر العرب | https://chat-iraq.com/dardasha/durar/ | غرف عربية متنوعة تحت باب واحد |
+| الألعاب | https://chat-iraq.com/al3ab/ | ألعاب جماعية داخل المتصفح |
+| المقالات | https://chat-iraq.com/articles/ | مقالات ونصائح حول الدردشة والسلامة الرقمية |
+| الأسئلة الشائعة | https://chat-iraq.com/questions/ | إجابات مباشرة عن أكثر الأسئلة تكراراً |
+| المنتدى | https://chat-iraq.com/Forum/ | نقاشات مكتوبة بين الزوار |
+| أخبار الدردشة | https://chat-iraq.com/news/ | تحديثات وموضوعات خفيفة |
+| دليل الشات | https://chat-iraq.com/dalil/ | شرح استخدام الموقع خطوة بخطوة |
+| الملف الشخصي | https://chat-iraq.com/profile/ | إعداد الاسم المستعار والتفضيلات |
+| قوانين الموقع | https://chat-iraq.com/rules/ | قواعد السلوك والتعامل داخل الغرف |
+| شروط الاستخدام | https://chat-iraq.com/terms/ | الشروط القانونية لاستخدام الخدمة |
+| سياسة الخصوصية | https://chat-iraq.com/privacy/ | كيف يتعامل الموقع مع البيانات |
+| العلامة | https://chat-iraq.com/brand/ | التعريف الرسمي باسم «عسل تايم» ومصادره |
+| اتصل بنا | https://chat-iraq.com/contact/ | للاستفسارات والملاحظات |
+
+## كيف تبدأ
+
+1. افتح https://chat-iraq.com/ من متصفح الجوال.
+2. اختر غرفة أو ابدأ من الغرفة العامة.
+3. اكتب اسمًا مستعارًا وادخل مباشرة؛ لا تسجيل ولا تحميل تطبيق.
+
+## الخصوصية والسلامة
+
+- لا يطلب الموقع كلمة مرور أو رمز تحقق من أي زائر، حتى لو ادّعى أنه مشرف.
+- تُستخدم أسماء مستعارة، ولا حاجة لبيانات شخصية للدخول.
+- القواعد المنشورة على https://chat-iraq.com/rules/ تنطبق على جميع الغرف.
+- للتبليغ عن مشكلة: https://chat-iraq.com/contact/
+
+## الحسابات الرسمية
+
+- فيسبوك: https://www.facebook.com/3asltime/
+- إنستغرام: https://www.instagram.com/3asltime
+- إكس: https://x.com/chatiraqi
+
+الموقع الرسمي الوحيد هو **chat-iraq.com**؛ أي روابط خارجية أخرى لا تُعد تابعة للعلامة.
+
+## نبذة تقنية
+
+الموقع واجهة ثابتة سريعة مبنية بـ **React + Vite** ومستضافة على **GitHub Pages**، مع تحسينات أداء ووصولية وبيانات منظمة لمحركات البحث. الدردشة تعمل من المتصفح دون تثبيت.
+
+## الحقوق
+
+© 2026 عسل تايم — جميع الحقوق محفوظة. الاسم والهوية البصرية ملك لأصحاب الموقع.

@@ -1,0 +1,231 @@
+[
+  {
+    "slug": "nada",
+    "winner": "/nada/",
+    "q": "شات ندى العراق",
+    "impr28": 3900,
+    "impr90": 10610,
+    "pos28": 5.6,
+    "donors": [
+      {
+        "path": "/nada.html",
+        "impr28": 0,
+        "pos28": 0
+      },
+      {
+        "path": "/nda-alayam/",
+        "impr28": 0,
+        "pos28": 0
+      },
+      {
+        "path": "/alnda/",
+        "impr28": 0,
+        "pos28": 0
+      }
+    ]
+  },
+  {
+    "slug": "nar-alhb",
+    "winner": "/nar-alhb/",
+    "q": "شات نار الحب",
+    "impr28": 3889,
+    "impr90": 7739,
+    "pos28": 2.98,
+    "donors": [
+      {
+        "path": "/nar-alhb-taym/",
+        "impr28": 1165,
+        "pos28": 7.59
+      },
+      {
+        "path": "/drdsh-nar-alhb-taym/",
+        "impr28": 567,
+        "pos28": 7.14
+      }
+    ]
+  },
+  {
+    "slug": "barby",
+    "winner": "/barby/",
+    "q": "شات باربي",
+    "impr28": 2367,
+    "impr90": 7154,
+    "pos28": 7.03,
+    "donors": [
+      {
+        "path": "/drdsh-barby-taym/",
+        "impr28": 5,
+        "pos28": 15.6
+      }
+    ]
+  },
+  {
+    "slug": "drb",
+    "winner": "/drb/",
+    "q": "شات درب",
+    "impr28": 1396,
+    "impr90": 7503,
+    "pos28": 5.2,
+    "donors": [
+      {
+        "path": "/drdsh-drb-taym/",
+        "impr28": 25,
+        "pos28": 8.88
+      },
+      {
+        "path": "/saaydh/",
+        "impr28": 0,
+        "pos28": 0
+      }
+    ]
+  },
+  {
+    "slug": "shkw-makw",
+    "winner": "/shkw-makw/",
+    "q": "شات شكو ماكو",
+    "impr28": 2238,
+    "impr90": 5252,
+    "pos28": 6.4,
+    "donors": [
+      {
+        "path": "/drdsh-shkw-makw-taym/",
+        "impr28": 20,
+        "pos28": 8.35
+      }
+    ]
+  },
+  {
+    "slug": "aaraqna-lwf",
+    "winner": "/aaraqna-lwf/",
+    "q": "عراقنا لوف",
+    "impr28": 1591,
+    "impr90": 6478,
+    "pos28": 6.4,
+    "donors": []
+  },
+  {
+    "slug": "layaly",
+    "winner": "/layaly/",
+    "q": "شات ليالي تايم",
+    "impr28": 1459,
+    "impr90": 6240,
+    "pos28": 9.28,
+    "donors": [
+      {
+        "path": "/lyaly-alkhlyj-taym/",
+        "impr28": 631,
+        "pos28": 4.17
+      },
+      {
+        "path": "/layaly-taym/",
+        "impr28": 393,
+        "pos28": 3.73
+      },
+      {
+        "path": "/lyaly-zman-taym/",
+        "impr28": 116,
+        "pos28": 3.45
+      },
+      {
+        "path": "/lyaly-zman/",
+        "impr28": 104,
+        "pos28": 9.71
+      },
+      {
+        "path": "/drdsh-layaly-taym/",
+        "impr28": 158,
+        "pos28": 2.88
+      },
+      {
+        "path": "/layaly.html",
+        "impr28": 1,
+        "pos28": 17
+      }
+    ]
+  },
+  {
+    "slug": "hyl-wlyl",
+    "winner": "/hyl-wlyl/",
+    "q": "شات هيل وليل",
+    "impr28": 1494,
+    "impr90": 5980,
+    "pos28": 6.15,
+    "donors": [
+      {
+        "path": "/hyl-wlyl-taym/",
+        "impr28": 295,
+        "pos28": 6.98
+      },
+      {
+        "path": "/drdsh-hyl-wlyl-taym/",
+        "impr28": 8,
+        "pos28": 8.25
+      }
+    ]
+  },
+  {
+    "slug": "bnwth-qlby",
+    "winner": "/bnwth-qlby/",
+    "q": "شات بنوتة قلبي للجوال",
+    "impr28": 1705,
+    "impr90": 5264,
+    "pos28": 6.89,
+    "donors": [
+      {
+        "path": "/chat/",
+        "impr28": 664,
+        "pos28": 4.05
+      }
+    ]
+  },
+  {
+    "slug": "wlh",
+    "winner": "/wlh/",
+    "q": "شات وله",
+    "impr28": 1770,
+    "impr90": 4964,
+    "pos28": 4.62,
+    "donors": [
+      {
+        "path": "/wlh-taym/",
+        "impr28": 114,
+        "pos28": 8.78
+      },
+      {
+        "path": "/wlh.html",
+        "impr28": 0,
+        "pos28": 0
+      }
+    ]
+  },
+  {
+    "slug": "alamyr",
+    "winner": "/alamyr/",
+    "q": "شات الامير",
+    "impr28": 1678,
+    "impr90": 3470,
+    "pos28": 3.41,
+    "donors": [
+      {
+        "path": "/alamyr-taym/",
+        "impr28": 192,
+        "pos28": 8.81
+      }
+    ]
+  },
+  {
+    "slug": "bghdad-stayl",
+    "winner": "/bghdad-stayl/",
+    "q": "شات بنات بغداد ستايل",
+    "impr28": 652,
+    "impr90": 5260,
+    "pos28": 7.97,
+    "donors": [
+      {
+        "path": "/aaraq-stayl/",
+        "impr28": 0,
+        "pos28": 0
+      }
+    ]
+  }
+]

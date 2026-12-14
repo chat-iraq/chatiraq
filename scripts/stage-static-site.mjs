@@ -10,8 +10,18 @@ const excludedDirectories = new Set([
 ]);
 const excludedFiles = new Set([
   'dnd.txt', 'package.json', 'package-lock.json', 'vite.config.js', 'tailwind.config.js',
-  'postcss.config.js', '.gitignore',
+  'postcss.config.js', '.gitignore', 'README.md',
 ]);
+// ملفات HTML/HTM قديمة في الجذر (نسخ legacy) تُبقى في المستودع لكن لا تُنشر.
+// الصفحات الحية منشورة كمجلدات /slug/index.html. نستثني فقط index.html و404.html.
+const isLegacyRootHtml = (source, entry) =>
+  entry.isFile() &&
+  path.dirname(source) === root &&
+  /^.+\.html?$/i.test(entry.name) &&
+  !['index.html', '404.html'].includes(entry.name.toLowerCase());
+
+// أي ملف .htm لا يُنشر (النسخة القياسية هي .html). يمنع ظهور روابط /index.htm.
+const isHtmFile = (entry) => entry.isFile() && /\.htm$/i.test(entry.name);
 
 let copied = 0;
 let bytes = 0;
@@ -34,7 +44,7 @@ function walk(directory) {
       continue;
     }
 
-    if (!entry.isFile() || excludedFiles.has(entry.name) || /^session-ses_.*\.md$/i.test(entry.name)) {
+    if (!entry.isFile() || excludedFiles.has(entry.name) || /^session-ses_.*\.md$/i.test(entry.name) || isLegacyRootHtml(source, entry) || isHtmFile(entry)) {
       skipped += 1;
       continue;
     }

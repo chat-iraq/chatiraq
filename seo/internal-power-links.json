@@ -1,0 +1,1076 @@
+{
+  "generatedAt": "2026-12-14T03:58:06.187Z",
+  "count": 107,
+  "plan": [
+    {
+      "donor": "/qmr-bghdad-taym/",
+      "winner": "/qmr-bghdad/",
+      "query": "شات قمر بغداد",
+      "donorImpr28": 3609,
+      "donorImpr90": 4334,
+      "donorPos28": 7.4103629814353,
+      "winnerPos28": 4.324107389980625,
+      "totalImpr28": 11028
+    },
+    {
+      "donor": "/nar-alhb-taym/",
+      "winner": "/nar-alhb/",
+      "query": "شات نار الحب",
+      "donorImpr28": 1165,
+      "donorImpr90": 2238,
+      "donorPos28": 7.592274678111588,
+      "winnerPos28": 2.9842373667130273,
+      "totalImpr28": 3889
+    },
+    {
+      "donor": "/chat/",
+      "winner": "/bnwth-qlby/",
+      "query": "شات بنوتة قلبي للجوال",
+      "donorImpr28": 664,
+      "donorImpr90": 903,
+      "donorPos28": 4.048192771084338,
+      "winnerPos28": 6.891450528338137,
+      "totalImpr28": 1705
+    },
+    {
+      "donor": "/lyaly-alkhlyj-taym/",
+      "winner": "/layaly/",
+      "query": "شات ليالي تايم",
+      "donorImpr28": 631,
+      "donorImpr90": 631,
+      "donorPos28": 4.1743264659271,
+      "winnerPos28": 9.275862068965518,
+      "totalImpr28": 1459
+    },
+    {
+      "donor": "/drdsh-nar-alhb-taym/",
+      "winner": "/nar-alhb/",
+      "query": "شات نار الحب",
+      "donorImpr28": 567,
+      "donorImpr90": 640,
+      "donorPos28": 7.141093474426808,
+      "winnerPos28": 2.9842373667130273,
+      "totalImpr28": 3889
+    },
+    {
+      "donor": "/ghym-wmtr/",
+      "winner": "/ghym-wmtr-taym/",
+      "query": "شات مطر وغيم",
+      "donorImpr28": 519,
+      "donorImpr90": 523,
+      "donorPos28": 8.500963391136802,
+      "winnerPos28": 5.848203939745075,
+      "totalImpr28": 1382
+    },
+    {
+      "donor": "/baghdad/",
+      "winner": "/baghdadyat/",
+      "query": "شات بغداديات",
+      "donorImpr28": 135,
+      "donorImpr90": 1514,
+      "donorPos28": 9.185185185185185,
+      "winnerPos28": 8.149606299212598,
+      "totalImpr28": 394
+    },
+    {
+      "donor": "/layaly-taym/",
+      "winner": "/layaly/",
+      "query": "شات ليالي تايم",
+      "donorImpr28": 393,
+      "donorImpr90": 723,
+      "donorPos28": 3.7302798982188294,
+      "winnerPos28": 9.275862068965518,
+      "totalImpr28": 1459
+    },
+    {
+      "donor": "/ghym-wmtr-taym/",
+      "winner": "/ghym-wmtr/",
+      "query": "شات غيم ومطر",
+      "donorImpr28": 372,
+      "donorImpr90": 636,
+      "donorPos28": 6.564516129032258,
+      "winnerPos28": 8.268987341772153,
+      "totalImpr28": 688
+    },
+    {
+      "donor": "/bwlyfard-taym/",
+      "winner": "/bwlyfard/",
+      "query": "شات بوليفارد",
+      "donorImpr28": 324,
+      "donorImpr90": 637,
+      "donorPos28": 6.067901234567901,
+      "winnerPos28": 3.779352226720648,
+      "totalImpr28": 951
+    },
+    {
+      "donor": "/lyaly-zman-taym/",
+      "winner": "/layaly/",
+      "query": "شات ليالي تايم",
+      "donorImpr28": 116,
+      "donorImpr90": 1250,
+      "donorPos28": 3.4482758620689653,
+      "winnerPos28": 9.275862068965518,
+      "totalImpr28": 1459
+    },
+    {
+      "donor": "/drdsh-asel/",
+      "winner": "/",
+      "query": "شات عسل",
+      "donorImpr28": 265,
+      "donorImpr90": 761,
+      "donorPos28": 5.750943396226415,
+      "winnerPos28": 6.003003003003003,
+      "totalImpr28": 786
+    },
+    {
+      "donor": "/hyl-wlyl-taym/",
+      "winner": "/hyl-wlyl/",
+      "query": "شات هيل وليل",
+      "donorImpr28": 295,
+      "donorImpr90": 460,
+      "donorPos28": 6.976271186440678,
+      "winnerPos28": 6.148614609571789,
+      "totalImpr28": 1494
+    },
+    {
+      "donor": "/rwh-alaaraq-taym/",
+      "winner": "/rwh-alaaraq/",
+      "query": "شات روح العراق",
+      "donorImpr28": 289,
+      "donorImpr90": 289,
+      "donorPos28": 7.619377162629758,
+      "winnerPos28": 5.803782505910165,
+      "totalImpr28": 1558
+    },
+    {
+      "donor": "/jrh-alaaraq-taym/",
+      "winner": "/jrh-alaaraq/",
+      "query": "شات جرح",
+      "donorImpr28": 193,
+      "donorImpr90": 553,
+      "donorPos28": 9.05181347150259,
+      "winnerPos28": 4.86984126984127,
+      "totalImpr28": 508
+    },
+    {
+      "donor": "/taab-aamry-taym/",
+      "winner": "/taab-aamry/",
+      "query": "شات تعب عمري",
+      "donorImpr28": 227,
+      "donorImpr90": 345,
+      "donorPos28": 7.7312775330396475,
+      "winnerPos28": 5.6871165644171775,
+      "totalImpr28": 581
+    },
+    {
+      "donor": "/bnwth-qlby/",
+      "winner": "/chat/",
+      "query": "شات بنوته قلبي",
+      "donorImpr28": 216,
+      "donorImpr90": 360,
+      "donorPos28": 9.25462962962963,
+      "winnerPos28": 8.451623931623931,
+      "totalImpr28": 3141
+    },
+    {
+      "donor": "/alamyr-taym/",
+      "winner": "/alamyr/",
+      "query": "شات الامير",
+      "donorImpr28": 192,
+      "donorImpr90": 373,
+      "donorPos28": 8.807291666666668,
+      "winnerPos28": 3.411170928667564,
+      "totalImpr28": 1678
+    },
+    {
+      "donor": "/lyaly-zman/",
+      "winner": "/layaly/",
+      "query": "شات ليالي تايم",
+      "donorImpr28": 104,
+      "donorImpr90": 632,
+      "donorPos28": 9.711538461538462,
+      "winnerPos28": 9.275862068965518,
+      "totalImpr28": 1459
+    },
+    {
+      "donor": "/drdsh-aylaf-qrysh-taym/",
+      "winner": "/aylaf-qrysh/",
+      "query": "شات ايلاف",
+      "donorImpr28": 87,
+      "donorImpr90": 679,
+      "donorPos28": 5.402298850574713,
+      "winnerPos28": 2.8621700879765397,
+      "totalImpr28": 649
+    },
+    {
+      "donor": "/dlaa-aaraq/",
+      "winner": "/drdsh-dlaa-aaraq-taym/",
+      "query": "شات دلع عراقي",
+      "donorImpr28": 14,
+      "donorImpr90": 870,
+      "donorPos28": 8.928571428571429,
+      "winnerPos28": 9.357487922705314,
+      "totalImpr28": 447
+    },
+    {
+      "donor": "/aylaf-qrysh-taym/",
+      "winner": "/aylaf-qrysh/",
+      "query": "شات ايلاف",
+      "donorImpr28": 221,
+      "donorImpr90": 222,
+      "donorPos28": 4.542986425339366,
+      "winnerPos28": 2.8621700879765397,
+      "totalImpr28": 649
+    },
+    {
+      "donor": "/drdsh-awtar-alhb-taym/",
+      "winner": "/awtar-alhb-taym/",
+      "query": "شات اوتار الحب",
+      "donorImpr28": 216,
+      "donorImpr90": 217,
+      "donorPos28": 9.49074074074074,
+      "winnerPos28": 9.025943396226415,
+      "totalImpr28": 643
+    },
+    {
+      "donor": "/drdsh-qmr-bghdad-taym/",
+      "winner": "/qmr-bghdad/",
+      "query": "شات قمر بغداد",
+      "donorImpr28": 187,
+      "donorImpr90": 285,
+      "donorPos28": 9.37433155080214,
+      "winnerPos28": 4.324107389980625,
+      "totalImpr28": 11028
+    },
+    {
+      "donor": "/drdsh-ansta-alaaraq/",
+      "winner": "/ansta-bghdad-taym/",
+      "query": "شات انستا",
+      "donorImpr28": 106,
+      "donorImpr90": 507,
+      "donorPos28": 7.009433962264151,
+      "winnerPos28": 6.339285714285714,
+      "totalImpr28": 458
+    },
+    {
+      "donor": "/qmr-bghdad-taym/",
+      "winner": "/qmr-bghdad/",
+      "query": "شاتقمر بغداد",
+      "donorImpr28": 183,
+      "donorImpr90": 243,
+      "donorPos28": 8.530054644808743,
+      "winnerPos28": 4.081521739130435,
+      "totalImpr28": 556
+    },
+    {
+      "donor": "/qmr-aaraq/",
+      "winner": "/qmr-bghdad/",
+      "query": "شات قمر بغداد",
+      "donorImpr28": 1,
+      "donorImpr90": 714,
+      "donorPos28": 20,
+      "winnerPos28": 4.324107389980625,
+      "totalImpr28": 11028
+    },
+    {
+      "donor": "/nada.html",
+      "winner": "/nada/",
+      "query": "شات ندى العراق",
+      "donorImpr28": 0,
+      "donorImpr90": 686,
+      "donorPos28": 0,
+      "winnerPos28": 5.6038461538461535,
+      "totalImpr28": 3900
+    },
+    {
+      "donor": "/baghdadyat.html",
+      "winner": "/baghdadyat/",
+      "query": "شات بغداديات",
+      "donorImpr28": 0,
+      "donorImpr90": 647,
+      "donorPos28": 0,
+      "winnerPos28": 8.149606299212598,
+      "totalImpr28": 394
+    },
+    {
+      "donor": "/drdsh-layaly-taym/",
+      "winner": "/layaly/",
+      "query": "شات ليالي تايم",
+      "donorImpr28": 158,
+      "donorImpr90": 158,
+      "donorPos28": 2.879746835443038,
+      "winnerPos28": 9.275862068965518,
+      "totalImpr28": 1459
+    },
+    {
+      "donor": "/drdsh-bwlyfard-taym/",
+      "winner": "/bwlyfard/",
+      "query": "شات بوليفارد",
+      "donorImpr28": 133,
+      "donorImpr90": 228,
+      "donorPos28": 6.030075187969925,
+      "winnerPos28": 3.779352226720648,
+      "totalImpr28": 951
+    },
+    {
+      "donor": "/drdsh-sdy-alaarb-taym/",
+      "winner": "/sdy-alaarb-taym/",
+      "query": "شات صدى العرب",
+      "donorImpr28": 45,
+      "donorImpr90": 485,
+      "donorPos28": 10.466666666666667,
+      "winnerPos28": 9.962857142857143,
+      "totalImpr28": 395
+    },
+    {
+      "donor": "/banotah/",
+      "winner": "/bnwth-aamry/",
+      "query": "شات بنوته عمري",
+      "donorImpr28": 59,
+      "donorImpr90": 440,
+      "donorPos28": 7.52542372881356,
+      "winnerPos28": 6.3431372549019605,
+      "totalImpr28": 266
+    },
+    {
+      "donor": "/drdsh-bghdad-alaaraq-taym/",
+      "winner": "/bghdad-taym/",
+      "query": "شات بغداد تايم",
+      "donorImpr28": 143,
+      "donorImpr90": 187,
+      "donorPos28": 6.993006993006993,
+      "winnerPos28": 7.815642458100559,
+      "totalImpr28": 659
+    },
+    {
+      "donor": "/qmr-bghdad.html",
+      "winner": "/qmr-bghdad/",
+      "query": "شات قمر بغداد",
+      "donorImpr28": 0,
+      "donorImpr90": 588,
+      "donorPos28": 0,
+      "winnerPos28": 4.324107389980625,
+      "totalImpr28": 11028
+    },
+    {
+      "donor": "/wlh-taym/",
+      "winner": "/wlh/",
+      "query": "شات وله",
+      "donorImpr28": 114,
+      "donorImpr90": 242,
+      "donorPos28": 8.780701754385966,
+      "winnerPos28": 4.621980676328502,
+      "totalImpr28": 1770
+    },
+    {
+      "donor": "/sahrtna.html",
+      "winner": "/sahrtna/",
+      "query": "شات سهرتنا",
+      "donorImpr28": 6,
+      "donorImpr90": 551,
+      "donorPos28": 8.333333333333332,
+      "winnerPos28": 7.390243902439025,
+      "totalImpr28": 827
+    },
+    {
+      "donor": "/bghdad-alaaraq-taym/",
+      "winner": "/bghdad-taym/",
+      "query": "شات بغداد تايم",
+      "donorImpr28": 127,
+      "donorImpr90": 154,
+      "donorPos28": 7.834645669291339,
+      "winnerPos28": 7.815642458100559,
+      "totalImpr28": 659
+    },
+    {
+      "donor": "/bnwth-qlby/",
+      "winner": "/chat/",
+      "query": "شات بنوتات قلبي",
+      "donorImpr28": 44,
+      "donorImpr90": 393,
+      "donorPos28": 6.363636363636363,
+      "winnerPos28": 5.82089552238806,
+      "totalImpr28": 178
+    },
+    {
+      "donor": "/aasl-jwal/",
+      "winner": "/",
+      "query": "شات عسل",
+      "donorImpr28": 98,
+      "donorImpr90": 230,
+      "donorPos28": 7.979591836734694,
+      "winnerPos28": 6.003003003003003,
+      "totalImpr28": 786
+    },
+    {
+      "donor": "/bnwth-qlby/",
+      "winner": "/chat/",
+      "query": "بنوتة قلبي",
+      "donorImpr28": 21,
+      "donorImpr90": 439,
+      "donorPos28": 10.19047619047619,
+      "winnerPos28": 6.431221020092735,
+      "totalImpr28": 668
+    },
+    {
+      "donor": "/drdsh-ansta/",
+      "winner": "/ansta-bghdad-taym/",
+      "query": "شات انستا",
+      "donorImpr28": 96,
+      "donorImpr90": 169,
+      "donorPos28": 5.822916666666667,
+      "winnerPos28": 6.339285714285714,
+      "totalImpr28": 458
+    },
+    {
+      "donor": "/bghdad-taym.html",
+      "winner": "/bghdad-taym/",
+      "query": "شات بغداد تايم",
+      "donorImpr28": 0,
+      "donorImpr90": 426,
+      "donorPos28": 0,
+      "winnerPos28": 7.815642458100559,
+      "totalImpr28": 659
+    },
+    {
+      "donor": "/mladh-taym/",
+      "winner": "/mladh/",
+      "query": "شات ملاذ",
+      "donorImpr28": 92,
+      "donorImpr90": 147,
+      "donorPos28": 8.293478260869566,
+      "winnerPos28": 6.30379746835443,
+      "totalImpr28": 963
+    },
+    {
+      "donor": "/fola.html",
+      "winner": "/fola/",
+      "query": "شات فله",
+      "donorImpr28": 0,
+      "donorImpr90": 361,
+      "donorPos28": 0,
+      "winnerPos28": 10.892682926829268,
+      "totalImpr28": 205
+    },
+    {
+      "donor": "/msk-taym/",
+      "winner": "/msk/",
+      "query": "شات مسك",
+      "donorImpr28": 71,
+      "donorImpr90": 76,
+      "donorPos28": 7.098591549295775,
+      "winnerPos28": 3.941860465116279,
+      "totalImpr28": 587
+    },
+    {
+      "donor": "/drdsh-shrat-bghdad-taym/",
+      "winner": "/bghdad-taym/",
+      "query": "شات بغداد تايم",
+      "donorImpr28": 65,
+      "donorImpr90": 65,
+      "donorPos28": 7.446153846153846,
+      "winnerPos28": 7.815642458100559,
+      "totalImpr28": 659
+    },
+    {
+      "donor": "/fhawh-taym/",
+      "winner": "/fhawh/",
+      "query": "شات فهاوه",
+      "donorImpr28": 60,
+      "donorImpr90": 80,
+      "donorPos28": 8.3,
+      "winnerPos28": 2.848249027237354,
+      "totalImpr28": 332
+    },
+    {
+      "donor": "/sqwr-alaarb/",
+      "winner": "/alsqwr/",
+      "query": "شات صقور العراق",
+      "donorImpr28": 37,
+      "donorImpr90": 147,
+      "donorPos28": 15.54054054054054,
+      "winnerPos28": 8.073941134242641,
+      "totalImpr28": 1449
+    },
+    {
+      "donor": "/iraq-chat/index.html",
+      "winner": "/",
+      "query": "شات عسل تايم",
+      "donorImpr28": 38,
+      "donorImpr90": 139,
+      "donorPos28": 3.8421052631578947,
+      "winnerPos28": 1,
+      "totalImpr28": 208
+    },
+    {
+      "donor": "/yaqwt-taym/",
+      "winner": "/yaqwt/",
+      "query": "شات ياقوت العراق",
+      "donorImpr28": 47,
+      "donorImpr90": 109,
+      "donorPos28": 9.106382978723405,
+      "winnerPos28": 3.6759776536312847,
+      "totalImpr28": 405
+    },
+    {
+      "donor": "/insta/",
+      "winner": "/drdsh-ansta-alaaraq/",
+      "query": "شات انستا العراق",
+      "donorImpr28": 3,
+      "donorImpr90": 240,
+      "donorPos28": 64.66666666666666,
+      "winnerPos28": 6.233983286908078,
+      "totalImpr28": 724
+    },
+    {
+      "donor": "/lyaly-zman-taym/",
+      "winner": "/lyaly-zman/",
+      "query": "شات ليالي زمان",
+      "donorImpr28": 57,
+      "donorImpr90": 75,
+      "donorPos28": 14.596491228070175,
+      "winnerPos28": 8.88626907073509,
+      "totalImpr28": 778
+    },
+    {
+      "donor": "/insta/",
+      "winner": "/ansta-bghdad-taym/",
+      "query": "شات انستا",
+      "donorImpr28": 5,
+      "donorImpr90": 228,
+      "donorPos28": 17.6,
+      "winnerPos28": 6.339285714285714,
+      "totalImpr28": 458
+    },
+    {
+      "donor": "/layaly.html",
+      "winner": "/layaly/",
+      "query": "شات ليالي تايم",
+      "donorImpr28": 1,
+      "donorImpr90": 237,
+      "donorPos28": 17,
+      "winnerPos28": 9.275862068965518,
+      "totalImpr28": 1459
+    },
+    {
+      "donor": "/asel/",
+      "winner": "/",
+      "query": "شات عسل",
+      "donorImpr28": 37,
+      "donorImpr90": 126,
+      "donorPos28": 8.054054054054054,
+      "winnerPos28": 6.003003003003003,
+      "totalImpr28": 786
+    },
+    {
+      "donor": "/trf.html",
+      "winner": "/trf/",
+      "query": "شات ترف",
+      "donorImpr28": 0,
+      "donorImpr90": 216,
+      "donorPos28": 0,
+      "winnerPos28": 7.593220338983051,
+      "totalImpr28": 720
+    },
+    {
+      "donor": "/amwaj-alaaraq-taym/",
+      "winner": "/amwaj-alaaraq/",
+      "query": "شات امواج العراق",
+      "donorImpr28": 49,
+      "donorImpr90": 52,
+      "donorPos28": 6.979591836734694,
+      "winnerPos28": 6.392,
+      "totalImpr28": 431
+    },
+    {
+      "donor": "/bnwth-qlby/",
+      "winner": "/chat/",
+      "query": "شات بنوتة قلبي",
+      "donorImpr28": 38,
+      "donorImpr90": 68,
+      "donorPos28": 18.5,
+      "winnerPos28": 9.555194805194805,
+      "totalImpr28": 346
+    },
+    {
+      "donor": "/drdsh-lyl-wshr-taym/",
+      "winner": "/lyl-wshr/",
+      "query": "شات ليل وسهر",
+      "donorImpr28": 34,
+      "donorImpr90": 75,
+      "donorPos28": 9.794117647058824,
+      "winnerPos28": 4.764341085271318,
+      "totalImpr28": 679
+    },
+    {
+      "donor": "/oman-chat/",
+      "winner": "/oman.html",
+      "query": "شات عمان",
+      "donorImpr28": 0,
+      "donorImpr90": 170,
+      "donorPos28": 0,
+      "winnerPos28": 0,
+      "totalImpr28": 0
+    },
+    {
+      "donor": "/taab-aamry-taym/",
+      "winner": "/taab-aamry/",
+      "query": "شات عمري",
+      "donorImpr28": 0,
+      "donorImpr90": 169,
+      "donorPos28": 0,
+      "winnerPos28": 8.089285714285715,
+      "totalImpr28": 57
+    },
+    {
+      "donor": "/drdsh-shkw-makw-taym/",
+      "winner": "/shkw-makw/",
+      "query": "شات شكو ماكو",
+      "donorImpr28": 20,
+      "donorImpr90": 105,
+      "donorPos28": 8.35,
+      "winnerPos28": 6.402164111812444,
+      "totalImpr28": 2238
+    },
+    {
+      "donor": "/l7en/",
+      "winner": "/l7n/",
+      "query": "شات لحن",
+      "donorImpr28": 27,
+      "donorImpr90": 82,
+      "donorPos28": 8.185185185185185,
+      "winnerPos28": 6.271788990825688,
+      "totalImpr28": 899
+    },
+    {
+      "donor": "/drdsh-ansta-bghdad-taym/",
+      "winner": "/ansta-bghdad-taym/",
+      "query": "شات انستا",
+      "donorImpr28": 27,
+      "donorImpr90": 81,
+      "donorPos28": 5.592592592592593,
+      "winnerPos28": 6.339285714285714,
+      "totalImpr28": 458
+    },
+    {
+      "donor": "/drdsh-barby-taym/",
+      "winner": "/barby/",
+      "query": "دردشه باربي",
+      "donorImpr28": 20,
+      "donorImpr90": 84,
+      "donorPos28": 7.4,
+      "winnerPos28": 7.955252918287938,
+      "totalImpr28": 534
+    },
+    {
+      "donor": "/a2/",
+      "winner": "/bghdad-taym/",
+      "query": "شات بغداد تايم",
+      "donorImpr28": 22,
+      "donorImpr90": 75,
+      "donorPos28": 8.59090909090909,
+      "winnerPos28": 7.815642458100559,
+      "totalImpr28": 659
+    },
+    {
+      "donor": "/baghdad/",
+      "winner": "/bghdad-taym/",
+      "query": "شات بغداد تايم",
+      "donorImpr28": 9,
+      "donorImpr90": 106,
+      "donorPos28": 9.555555555555555,
+      "winnerPos28": 7.815642458100559,
+      "totalImpr28": 659
+    },
+    {
+      "donor": "/alqsym-taym/",
+      "winner": "/alqsym/",
+      "query": "شات القصيم",
+      "donorImpr28": 7,
+      "donorImpr90": 107,
+      "donorPos28": 8.857142857142858,
+      "winnerPos28": 7.820960698689956,
+      "totalImpr28": 694
+    },
+    {
+      "donor": "/drdsh-taab-aamry-taym/",
+      "winner": "/taab-aamry/",
+      "query": "شات تعب عمري",
+      "donorImpr28": 28,
+      "donorImpr90": 32,
+      "donorPos28": 3.9285714285714284,
+      "winnerPos28": 5.6871165644171775,
+      "totalImpr28": 581
+    },
+    {
+      "donor": "/baghdadyat/",
+      "winner": "/bghdad-taym/",
+      "query": "شات بغداد تايم",
+      "donorImpr28": 23,
+      "donorImpr90": 45,
+      "donorPos28": 11,
+      "winnerPos28": 7.815642458100559,
+      "totalImpr28": 659
+    },
+    {
+      "donor": "/drdsh-aaraq-alnbla-taym/",
+      "winner": "/iraq/",
+      "query": "شات عراق النبلاء",
+      "donorImpr28": 27,
+      "donorImpr90": 28,
+      "donorPos28": 8.407407407407408,
+      "winnerPos28": 7.4045307443365695,
+      "totalImpr28": 341
+    },
+    {
+      "donor": "/rjawy.html",
+      "winner": "/rjawy/",
+      "query": "شات رجاوي",
+      "donorImpr28": 0,
+      "donorImpr90": 104,
+      "donorPos28": 0,
+      "winnerPos28": 8.078674948240167,
+      "totalImpr28": 499
+    },
+    {
+      "donor": "/drdsh-drb-taym/",
+      "winner": "/drb/",
+      "query": "شات درب",
+      "donorImpr28": 25,
+      "donorImpr90": 25,
+      "donorPos28": 8.879999999999999,
+      "winnerPos28": 5.1950328707085465,
+      "totalImpr28": 1396
+    },
+    {
+      "donor": "/iraqy-chat-jawal/",
+      "winner": "/",
+      "query": "شات عسل",
+      "donorImpr28": 24,
+      "donorImpr90": 25,
+      "donorPos28": 6.458333333333333,
+      "winnerPos28": 6.003003003003003,
+      "totalImpr28": 786
+    },
+    {
+      "donor": "/contact/",
+      "winner": "/",
+      "query": "شات عسل تايم",
+      "donorImpr28": 21,
+      "donorImpr90": 32,
+      "donorPos28": 3.5714285714285716,
+      "winnerPos28": 1,
+      "totalImpr28": 208
+    },
+    {
+      "donor": "/lyaly-zman-taym/",
+      "winner": "/lyaly-zman/",
+      "query": "ليالي زمان",
+      "donorImpr28": 18,
+      "donorImpr90": 40,
+      "donorPos28": 15.333333333333334,
+      "winnerPos28": 7.365617433414044,
+      "totalImpr28": 432
+    },
+    {
+      "donor": "/wlh.html",
+      "winner": "/wlh/",
+      "query": "شات وله",
+      "donorImpr28": 0,
+      "donorImpr90": 88,
+      "donorPos28": 0,
+      "winnerPos28": 4.621980676328502,
+      "totalImpr28": 1770
+    },
+    {
+      "donor": "/sqwr-alaarb-taym/",
+      "winner": "/alsqwr/",
+      "query": "شات صقور العراق",
+      "donorImpr28": 19,
+      "donorImpr90": 29,
+      "donorPos28": 17.42105263157895,
+      "winnerPos28": 8.073941134242641,
+      "totalImpr28": 1449
+    },
+    {
+      "donor": "/dlaa-bghdad/",
+      "winner": "/drdsh-dlaa-aaraq-taym/",
+      "query": "شات دلع عراقي",
+      "donorImpr28": 18,
+      "donorImpr90": 28,
+      "donorPos28": 10.555555555555555,
+      "winnerPos28": 9.357487922705314,
+      "totalImpr28": 447
+    },
+    {
+      "donor": "/bnwth-qlby/",
+      "winner": "/chat/",
+      "query": "شات بنوته قلبی",
+      "donorImpr28": 17,
+      "donorImpr90": 31,
+      "donorPos28": 9.470588235294118,
+      "winnerPos28": 7.011049723756906,
+      "totalImpr28": 560
+    },
+    {
+      "donor": "/abn-alymn-taym/",
+      "winner": "/abn-alymn/",
+      "query": "شات ابن اليمن",
+      "donorImpr28": 20,
+      "donorImpr90": 20,
+      "donorPos28": 8.45,
+      "winnerPos28": 6.55632183908046,
+      "totalImpr28": 459
+    },
+    {
+      "donor": "/sub/",
+      "winner": "/",
+      "query": "شات عسل تايم",
+      "donorImpr28": 7,
+      "donorImpr90": 55,
+      "donorPos28": 12.142857142857142,
+      "winnerPos28": 1,
+      "totalImpr28": 208
+    },
+    {
+      "donor": "/about/",
+      "winner": "/",
+      "query": "شات عسل تايم",
+      "donorImpr28": 6,
+      "donorImpr90": 57,
+      "donorPos28": 7.333333333333333,
+      "winnerPos28": 1,
+      "totalImpr28": 208
+    },
+    {
+      "donor": "/sahratalarab.html",
+      "winner": "/",
+      "query": "شات عسل",
+      "donorImpr28": 0,
+      "donorImpr90": 74,
+      "donorPos28": 0,
+      "winnerPos28": 6.003003003003003,
+      "totalImpr28": 786
+    },
+    {
+      "donor": "/sahratalarab.html",
+      "winner": "/",
+      "query": "شات عسل تايم",
+      "donorImpr28": 0,
+      "donorImpr90": 74,
+      "donorPos28": 0,
+      "winnerPos28": 1,
+      "totalImpr28": 208
+    },
+    {
+      "donor": "/drdsh-nbd-bghdad-taym/",
+      "winner": "/bghdad-taym/",
+      "query": "شات بغداد تايم",
+      "donorImpr28": 18,
+      "donorImpr90": 18,
+      "donorPos28": 8,
+      "winnerPos28": 7.815642458100559,
+      "totalImpr28": 659
+    },
+    {
+      "donor": "/rjawy-taym/",
+      "winner": "/rjawy/",
+      "query": "شات رجاوي",
+      "donorImpr28": 16,
+      "donorImpr90": 23,
+      "donorPos28": 14.6875,
+      "winnerPos28": 8.078674948240167,
+      "totalImpr28": 499
+    },
+    {
+      "donor": "/layaly.html",
+      "winner": "/layaly/",
+      "query": "شات ليالي بغداد",
+      "donorImpr28": 12,
+      "donorImpr90": 35,
+      "donorPos28": 9.5,
+      "winnerPos28": 9.070422535211268,
+      "totalImpr28": 101
+    },
+    {
+      "donor": "/drdsh-aasl-jwal-taym/",
+      "winner": "/",
+      "query": "شات عسل تايم",
+      "donorImpr28": 17,
+      "donorImpr90": 17,
+      "donorPos28": 6.882352941176471,
+      "winnerPos28": 1,
+      "totalImpr28": 208
+    },
+    {
+      "donor": "/lyaly-alaashq/",
+      "winner": "/layaly/",
+      "query": "شات ليالي بغداد",
+      "donorImpr28": 11,
+      "donorImpr90": 33,
+      "donorPos28": 8.727272727272727,
+      "winnerPos28": 9.070422535211268,
+      "totalImpr28": 101
+    },
+    {
+      "donor": "/bghdad-stayl/",
+      "winner": "/bghdad-taym/",
+      "query": "شات بغداد تايم",
+      "donorImpr28": 16,
+      "donorImpr90": 17,
+      "donorPos28": 9.375,
+      "winnerPos28": 7.815642458100559,
+      "totalImpr28": 659
+    },
+    {
+      "donor": "/aatr-wtn/",
+      "winner": "/aatr-alaaraq/",
+      "query": "شات عطر الحب",
+      "donorImpr28": 10,
+      "donorImpr90": 28,
+      "donorPos28": 12.7,
+      "winnerPos28": 9.210682492581602,
+      "totalImpr28": 1034
+    },
+    {
+      "donor": "/drdsh-fhawh-taym/",
+      "winner": "/fhawh/",
+      "query": "شات فهاوه",
+      "donorImpr28": 14,
+      "donorImpr90": 14,
+      "donorPos28": 9.928571428571429,
+      "winnerPos28": 2.848249027237354,
+      "totalImpr28": 332
+    },
+    {
+      "donor": "/drdsh-fjr-bghdad-taym/",
+      "winner": "/bghdad-taym/",
+      "query": "شات بغداد تايم",
+      "donorImpr28": 0,
+      "donorImpr90": 55,
+      "donorPos28": 0,
+      "winnerPos28": 7.815642458100559,
+      "totalImpr28": 659
+    },
+    {
+      "donor": "/nada.html",
+      "winner": "/",
+      "query": "شات عسل",
+      "donorImpr28": 0,
+      "donorImpr90": 54,
+      "donorPos28": 0,
+      "winnerPos28": 6.003003003003003,
+      "totalImpr28": 786
+    },
+    {
+      "donor": "/trf-taym/",
+      "winner": "/trf/",
+      "query": "شات ترف",
+      "donorImpr28": 12,
+      "donorImpr90": 16,
+      "donorPos28": 12.083333333333334,
+      "winnerPos28": 7.593220338983051,
+      "totalImpr28": 720
+    },
+    {
+      "donor": "/chatiraq/",
+      "winner": "/iraq/",
+      "query": "شات عراق النبلاء",
+      "donorImpr28": 1,
+      "donorImpr90": 49,
+      "donorPos28": 43,
+      "winnerPos28": 7.4045307443365695,
+      "totalImpr28": 341
+    },
+    {
+      "donor": "/drdsh-snab-bghdad-taym/",
+      "winner": "/bghdad-taym/",
+      "query": "شات بغداد تايم",
+      "donorImpr28": 0,
+      "donorImpr90": 46,
+      "donorPos28": 0,
+      "winnerPos28": 7.815642458100559,
+      "totalImpr28": 659
+    },
+    {
+      "donor": "/hwa-bghdad-taym/",
+      "winner": "/hwa-bghdad/",
+      "query": "شات هوى بغداد",
+      "donorImpr28": 3,
+      "donorImpr90": 37,
+      "donorPos28": 15.666666666666666,
+      "winnerPos28": 6.171965317919075,
+      "totalImpr28": 695
+    },
+    {
+      "donor": "/drralarab/",
+      "winner": "/",
+      "query": "شات عسل تايم",
+      "donorImpr28": 2,
+      "donorImpr90": 37,
+      "donorPos28": 1.5,
+      "winnerPos28": 1,
+      "totalImpr28": 208
+    },
+    {
+      "donor": "/qmr-bghdad.html",
+      "winner": "/qmr-bghdad/",
+      "query": "شاتقمر بغداد",
+      "donorImpr28": 0,
+      "donorImpr90": 42,
+      "donorPos28": 0,
+      "winnerPos28": 4.081521739130435,
+      "totalImpr28": 556
+    },
+    {
+      "donor": "/aatr-alnrjs/",
+      "winner": "/aatr-alaaraq/",
+      "query": "شات عطر الحب",
+      "donorImpr28": 10,
+      "donorImpr90": 10,
+      "donorPos28": 27.3,
+      "winnerPos28": 9.210682492581602,
+      "totalImpr28": 1034
+    },
+    {
+      "donor": "/baghdad/",
+      "winner": "/aaswlat-aaraq/",
+      "query": "شات عسولات بغداد",
+      "donorImpr28": 10,
+      "donorImpr90": 10,
+      "donorPos28": 22.6,
+      "winnerPos28": 7.068452380952381,
+      "totalImpr28": 353
+    },
+    {
+      "donor": "/",
+      "winner": "/layaly/",
+      "query": "شات ليالي تايم",
+      "donorImpr28": 1,
+      "donorImpr90": 33,
+      "donorPos28": 7,
+      "winnerPos28": 9.275862068965518,
+      "totalImpr28": 1459
+    },
+    {
+      "donor": "/",
+      "winner": "/aaraqna-kwl/",
+      "query": "شات عراق كول",
+      "donorImpr28": 0,
+      "donorImpr90": 35,
+      "donorPos28": 0,
+      "winnerPos28": 7.9066985645933014,
+      "totalImpr28": 424
+    },
+    {
+      "donor": "/questions/",
+      "winner": "/",
+      "query": "شات عسل تايم",
+      "donorImpr28": 1,
+      "donorImpr90": 31,
+      "donorPos28": 37,
+      "winnerPos28": 1,
+      "totalImpr28": 208
+    }
+  ]
+}
