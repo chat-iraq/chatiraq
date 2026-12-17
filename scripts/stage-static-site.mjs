@@ -42,7 +42,7 @@ function makeRedirectStub(targetUrl) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, follow">
+  <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://chat-iraq.com${safe}">
   <meta http-equiv="refresh" content="0; url=${safe}">
   <title>تحويل الصفحة</title>
