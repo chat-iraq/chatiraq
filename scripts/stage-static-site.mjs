@@ -14,18 +14,46 @@ const excludedFiles = new Set([
 ]);
 // ملفات HTML/HTM قديمة في الجذر (نسخ legacy) تُبقى في المستودع لكن لا تُنشر.
 // الصفحات الحية منشورة كمجلدات /slug/index.html. نستثني فقط index.html و404.html.
+// Legacy root HTML/HTM files used to be indexable. Do NOT publish them as duplicate content,
+// but do NOT turn them into 404 either (that drops accumulated Google signals).
+// Instead we emit a lightweight redirect stub that points to the clean /slug/ URL.
 const isLegacyRootHtml = (source, entry) =>
   entry.isFile() &&
   path.dirname(source) === root &&
   /^.+\.html?$/i.test(entry.name) &&
   !['index.html', '404.html'].includes(entry.name.toLowerCase());
 
-// أي ملف .htm لا يُنشر (النسخة القياسية هي .html). يمنع ظهور روابط /index.htm.
 const isHtmFile = (entry) => entry.isFile() && /\.htm$/i.test(entry.name);
 
 let copied = 0;
 let bytes = 0;
 let skipped = 0;
+let redirected = 0;
+
+function cleanTargetForLegacy(entryName) {
+  const base = entryName.replace(/\.html?$/i, '').replace(/\.htm$/i, '');
+  return { base, urlPath: `/${base}/` };
+}
+
+function makeRedirectStub(targetUrl) {
+  const safe = targetUrl.replace(/"/g, '&quot;');
+  return `<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://chat-iraq.com${safe}">
+  <meta http-equiv="refresh" content="0; url=${safe}">
+  <title>تحويل الصفحة</title>
+  <script>location.replace(${JSON.stringify(targetUrl)} + location.search + location.hash);</script>
+</head>
+<body>
+  <p>تم نقل هذه الصفحة إلى <a href="${safe}">${safe}</a>.</p>
+</body>
+</html>
+`;
+}
 
 function walk(directory) {
   for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
@@ -44,7 +72,27 @@ function walk(directory) {
       continue;
     }
 
-    if (!entry.isFile() || excludedFiles.has(entry.name) || /^session-ses_.*\.md$/i.test(entry.name) || isLegacyRootHtml(source, entry) || isHtmFile(entry)) {
+    if (!entry.isFile() || excludedFiles.has(entry.name) || /^session-ses_.*\.md$/i.test(entry.name)) {
+      skipped += 1;
+      continue;
+    }
+
+    // Emit a redirect stub for legacy root .html/.htm URLs so Google can pass signals to the clean /slug/.
+    if (isLegacyRootHtml(source, entry) || (isHtmFile(entry) && path.dirname(source) === root)) {
+      const { urlPath } = cleanTargetForLegacy(entry.name);
+      const destination = path.join(target, path.relative(root, source));
+      const content = makeRedirectStub(urlPath);
+      if (!dryRun) {
+        fs.mkdirSync(path.dirname(destination), { recursive: true });
+        fs.writeFileSync(destination, content, 'utf8');
+      }
+      redirected += 1;
+      bytes += Buffer.byteLength(content, 'utf8');
+      continue;
+    }
+
+    // Skip non-root .htm files (none expected in publish set, but keep safe).
+    if (isHtmFile(entry)) {
       skipped += 1;
       continue;
     }
@@ -64,4 +112,4 @@ if (!dryRun) {
 }
 walk(root);
 
-console.log(`Staged ${copied} files (${(bytes / 1048576).toFixed(1)} MB)${dryRun ? ' [dry-run]' : ''}; skipped ${skipped} dev entries.`);
+console.log(`Staged ${copied} files + ${redirected} legacy redirects (${(bytes / 1048576).toFixed(1)} MB)${dryRun ? ' [dry-run]' : ''}; skipped ${skipped} dev entries.`);
