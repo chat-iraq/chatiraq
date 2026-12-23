@@ -42,17 +42,30 @@ function makeRedirectStub(targetUrl) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content="noindex, follow">
   <link rel="canonical" href="https://chat-iraq.com${safe}">
   <meta http-equiv="refresh" content="0; url=${safe}">
   <title>تحويل الصفحة</title>
-  <script>location.replace(${JSON.stringify(targetUrl)} + location.search + location.hash);</script>
+  <script>(function(){var u=${JSON.stringify(targetUrl)} + location.search + location.hash; location.replace(u);})();</script>
 </head>
 <body>
   <p>تم نقل هذه الصفحة إلى <a href="${safe}">${safe}</a>.</p>
 </body>
 </html>
 `;
+}
+
+const SLASH_NORMALIZER = "<script>(function(){var p=location.pathname;if(!p)return;var q=location.search+location.hash;if(/\\/index\\.html?$/i.test(p)){location.replace(p.replace(/\\/index\\.html?$/i,'/')+q);return;}if(p!=='/'&&!p.endsWith('/')&&!/\\.[a-z0-9]+$/i.test(p)){location.replace(p+'/'+q);}})();</script>";
+
+function normalizeHtmlForPublish(source, content) {
+  let out = content;
+  // Normalize legacy /index.html canonical/link targets to clean trailing-slash URLs.
+  out = out.replace(/(https:\/\/chat-iraq\.com(?:\/[a-zA-Z0-9._~!$&'()*+,;=:@%-]+)*)\/index\.html(?=["'#?])/g, '$1/');
+  // Inject normalizer once: /dir/index.html -> /dir/ and /dir -> /dir/
+  if (out.includes('</head>') && !out.includes('/index\\.html?$/i.test(p)')) {
+    out = out.replace('</head>', SLASH_NORMALIZER + '\n</head>');
+  }
+  return out;
 }
 
 function walk(directory) {
@@ -100,10 +113,19 @@ function walk(directory) {
     const destination = path.join(target, path.relative(root, source));
     if (!dryRun) {
       fs.mkdirSync(path.dirname(destination), { recursive: true });
-      fs.copyFileSync(source, destination);
+      if (/.html?$/i.test(entry.name)) {
+        const raw = fs.readFileSync(source, 'utf8');
+        const normalized = normalizeHtmlForPublish(source, raw);
+        fs.writeFileSync(destination, normalized, 'utf8');
+        bytes += Buffer.byteLength(normalized, 'utf8');
+      } else {
+        fs.copyFileSync(source, destination);
+        bytes += fs.statSync(source).size;
+      }
+    } else {
+      bytes += fs.statSync(source).size;
     }
     copied += 1;
-    bytes += fs.statSync(source).size;
   }
 }
 
