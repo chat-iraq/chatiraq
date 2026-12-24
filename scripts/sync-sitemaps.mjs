@@ -18,11 +18,12 @@ if (urls.length === 0) {
 const existing = fs.existsSync(txtPath)
   ? fs.readFileSync(txtPath, 'utf8').split(/\r?\n/).filter(Boolean)
   : [];
-const known = new Set(existing);
-const additions = urls.filter((url) => !known.has(url));
+const desired = new Set(urls);
+const stale = existing.filter((url) => !desired.has(url));
+const additions = urls.filter((url) => !existing.includes(url));
 
 if (!dryRun) {
-  fs.writeFileSync(txtPath, `${[...existing, ...additions].join('\n')}\n`, 'utf8');
+  fs.writeFileSync(txtPath, `${urls.join('\n')}\n`, 'utf8');
 }
 
-console.log(`sitemap.xml: ${urls.length} URLs; sitemap.txt: ${existing.length + additions.length} URLs (+${additions.length} missing)${dryRun ? ' [dry-run]' : ''}`);
+console.log(`sitemap.xml: ${urls.length} URLs; sitemap.txt: ${urls.length} URLs (+${additions.length} added, -${stale.length} stale removed)${dryRun ? ' [dry-run]' : ''}`);
